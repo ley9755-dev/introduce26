@@ -1,0 +1,5 @@
+{
+  "name": "학생 기초조사자료 수집",
+  "description": "학생들의 기초조사자료를 수집하고 선생님이 엑셀로 다운로드할 수 있는 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
